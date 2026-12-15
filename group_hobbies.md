@@ -4,3 +4,7 @@
 - Cycling
 - Photography
 - Cooking
+## Friend
+- Gardening
+- Reading
+- Sketching
